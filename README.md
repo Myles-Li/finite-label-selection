@@ -1,6 +1,6 @@
 # Unbiased Candidate Selection with Finite Labels and Shared Randomness
 
-[Read the paper (PDF)](paper/output/pdf/finite-labels-en.pdf) · [Typst source](paper/paper.typ) · [Lean proofs](lean/README.md) · [Rational certificates](paper/LEAN.md) · [Reproduce the math](paper/README.md) · [CPU](runtime/README.md) · [GPU](runtime/GPU.md)
+[Read the paper (PDF)](paper/output/pdf/finite-labels-en.pdf) · [Typst source](paper/paper.typ) · [Lean proofs](lean/README.md) · [Rational certificates](paper/LEAN.md) · [Reproduce the math](paper/README.md) · [CPU](runtime/README.md) · [GPU](runtime/GPU.md) · [MIT and CC BY 4.0](LICENSING.md)
 
 A language model can propose several possible next tokens. A verifier can reuse one of them or sample a replacement, but every token must still appear with exactly the probability assigned by the target model. How much does the verifier lose when it sees only a short label for each proposal?
 
@@ -58,4 +58,8 @@ This is an AI-generated research manuscript for independent review. OpenAI Codex
 
 The paper credits previous work on multi-draft sampling, auctions, quantization and majorization. In particular, [Prajapati's earlier prototype](https://github.com/infinityscroll/speculative-decoding-counterexamples/tree/ded77311d1d233e217dfb25ebcce2a0818eb8e79) develops grouping, selective replacement and a projection for successive proposals. Sections 2 and 8 and Appendix C describe the relationship. No upstream code archive, checkpoint, tokenizer or private work log is distributed here.
 
-This version has no project license. External dependencies and model files retain their own terms.
+## Licenses
+
+Original software and Lean proof sources use the [MIT License](LICENSE). The original paper, explanatory text, figures and tables use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the work by title, version or commit and source link, include the license link and indicate any changes.
+
+See [licensing and attribution](LICENSING.md) for the exact scope. Third-party materials, dependencies, models and tokenizers retain their own terms. Standalone CSV files, logs and manifests are outside these grants.
