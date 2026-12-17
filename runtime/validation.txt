@@ -1,0 +1,47 @@
+python -B rational.py
+Dyadic case: strictly positive deficit True forbidden residual 0
+Five classes, fixed three-label ratio grid: (Fraction(1551, 1600), Fraction(38139, 39200))
+
+python -B verify.py
+Small tables x budgets 240 largest discrepancy 4.440892098500626e-16
+Sample check on the fixed kernel 50000 [0.06084 0.12138 0.19752 0.28132 0.33894]
+
+python -B edges.py
+Dyadic regression: fast and reference plans stopped. Exact output avoids token 0.
+CDF endpoints, zero masses, invalid proposals and subnormal identical-law rejection passed.
+Exact grids, unit direct, extra hit, draws, duplicate draws: 400 30 64 2880 1440
+Largest channel discrepancy 4.440892098500626e-16
+Knot-neighbor tests 120
+
+python -B audit_followup.py
+rrs 1024 mean, median, p95 (us), direct p, hits 55.734375 12.95 168.1 0.75230423 751
+ref8 1024 mean, median, p95 (us), direct p, hits 358.26855469 334.7 561.6 0.80263573 826
+new8 1024 mean, median, p95 (us), direct p, hits 239.96640625 214.3 342.6 0.80263573 826
+ref32 1024 mean, median, p95 (us), direct p, hits 361.92939453 332.95 575.2 0.80453458 831
+new32 1024 mean, median, p95 (us), direct p, hits 242.56357422 216.0 355.2 0.80453458 831
+Latency ratio new8 / ref8 (0.669795, 0.64407, 0.694281)
+Latency ratio new32 / ref32 (0.670196, 0.646922, 0.697718)
+Latency ratio new8 / new32 (0.989293, 0.95965, 1.01876)
+new8 incremental us per extra direct return vs rrs 3660.372
+new32 incremental us per extra direct return vs rrs 3577.024
+Rank profiles, mean direct and higher/lower vs fixed
+fixed 0.776116557 [0, 0]
+two 0.776432852 [124, 4]
+fivebit 0.775970147 [106, 22]
+continuous 0.775966839 [106, 22]
+grid3 0.781361675 [33, 0]
+Largest loss, zero-based prompt and offset 0.030656098667855236 7 1
+Shared run records checked, differences 96 0
+AR tokens/s, calls, hits, attempts 121.6012 960 0 0
+rrs tokens/s, calls, hits, attempts 100.2015 559 401 544
+labels8 tokens/s, calls, hits, attempts 102.8322 541 419 525
+labels32 tokens/s, calls, hits, attempts 100.5614 546 414 533
+greedy tokens/s, calls, hits, attempts 100.9581 549 411 531
+Throughput ratio labels8 / AR (0.845651, 0.822243, 0.871858)
+Throughput ratio labels8 / rrs (1.026253, 1.000718, 1.051178)
+Throughput ratio labels8 / greedy (1.018563, 0.981316, 1.053085)
+Throughput ratio labels8 / labels32 (1.022581, 0.991077, 1.05805)
+Throughput ratio labels32 / AR (0.826976, 0.810783, 0.847092)
+Throughput ratio labels32 / rrs (1.003591, 0.977339, 1.028308)
+Throughput ratio labels32 / greedy (0.996071, 0.966949, 1.030019)
+PASS. Every cell in Tables 4 to 6 agrees with the CSV files.

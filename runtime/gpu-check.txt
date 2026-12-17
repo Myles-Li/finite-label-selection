@@ -1,0 +1,71 @@
+gpu mean unrestricted 0.793334422
+rrs mean direct, mean/median/p95 us, maximum discrepancy 0.736964336 268.577 258.048 340.992 unmeasured
+labels8 mean direct, mean/median/p95 us, maximum discrepancy 0.791629715 276.177 266.24 360.448 1.865174681370263e-14
+labels8 microseconds per additional direct return 139.0294
+labels32 mean direct, mean/median/p95 us, maximum discrepancy 0.793301765 486.423 468.992 620.544 8.770761894538737e-15
+labels32 microseconds per additional direct return 3866.806
+labels128 mean direct, mean/median/p95 us, maximum discrepancy 0.793333766 1218.58 1307.648 1681.408 1.3378187446733136e-14
+labels128 microseconds per additional direct return 16853.1564
+AR tokens/s, p95 ms per completion, calls, hits, attempts 435.524 118.177 960 0 0
+one tokens/s, p95 ms per completion, calls, hits, attempts 338.212 145.14 592 368 579
+rrs tokens/s, p95 ms per completion, calls, hits, attempts 349.692 147.888 555 405 542
+labels8 tokens/s, p95 ms per completion, calls, hits, attempts 360.011 128.806 556 404 542
+labels32 tokens/s, p95 ms per completion, calls, hits, attempts 366.22 125.19 543 417 533
+labels128 tokens/s, p95 ms per completion, calls, hits, attempts 336.77 156.391 544 416 530
+greedy tokens/s, p95 ms per completion, calls, hits, attempts 361.235 136.103 545 415 533
+labels8 vs AR ratio and central bootstrap range (0.826616, 0.744129, 0.94415)
+labels8 vs rrs ratio and central bootstrap range (1.02951, 0.956642, 1.106797)
+labels8 vs greedy ratio and central bootstrap range (0.996613, 0.921261, 1.078616)
+labels32 vs AR ratio and central bootstrap range (0.840871, 0.784254, 0.927043)
+labels32 vs rrs ratio and central bootstrap range (1.047264, 0.990807, 1.107762)
+labels32 vs greedy ratio and central bootstrap range (1.0138, 0.980659, 1.047149)
+labels128 vs AR ratio and central bootstrap range (0.773252, 0.723656, 0.833539)
+labels128 vs rrs ratio and central bootstrap range (0.963048, 0.919986, 1.005655)
+labels128 vs greedy ratio and central bootstrap range (0.932275, 0.887274, 0.986815)
+PASS. All 120 path digests and counters agree, including 48 lookups.
+ablation AR tokens/s 481.379 ratio to target (1.0, 1.0, 1.0)
+ablation labels8 tokens/s 374.652 ratio to target (0.778288, 0.731357, 0.825436)
+ablation replay8 tokens/s 423.619 ratio to target (0.880011, 0.835774, 0.936514)
+ablation gain over real labeling (1.130701, 1.063982, 1.206652)
+seconds from real to target, real to lookup, fraction needed 0.5681 0.2962 1.91804
+ablation labels32 tokens/s 365.474 ratio to target (0.759223, 0.736942, 0.78449)
+ablation replay32 tokens/s 431.056 ratio to target (0.895461, 0.855899, 0.936833)
+ablation gain over real labeling (1.179444, 1.109215, 1.253328)
+seconds from real to target, real to lookup, fraction needed 0.6325 0.3996 1.582571
+gpu28 mean unrestricted 0.777442288
+rrs mean direct, mean/median/p95 us, maximum discrepancy 0.727211646 75.217 64.512 138.24 unmeasured
+labels8 mean direct, mean/median/p95 us, maximum discrepancy 0.775957528 76.508 63.488 123.904 2.90878432451791e-14
+labels8 microseconds per additional direct return 26.4837
+labels32 mean direct, mean/median/p95 us, maximum discrepancy 0.777402909 127.683 116.736 189.44 9.547918011776346e-15
+labels32 microseconds per additional direct return 1045.3264
+labels128 mean direct, mean/median/p95 us, maximum discrepancy 0.777441242 332.372 323.584 440.224 1.9984014443252818e-14
+labels128 microseconds per additional direct return 5119.5826
+AR tokens/s, p95 ms per completion, calls, hits, attempts 512.527 80.658 960 0 0
+one tokens/s, p95 ms per completion, calls, hits, attempts 446.206 98.515 589 371 572
+rrs tokens/s, p95 ms per completion, calls, hits, attempts 453.716 98.715 569 391 557
+labels8 tokens/s, p95 ms per completion, calls, hits, attempts 464.544 94.473 557 403 546
+labels32 tokens/s, p95 ms per completion, calls, hits, attempts 452.402 94.993 565 395 550
+labels128 tokens/s, p95 ms per completion, calls, hits, attempts 440.346 97.218 553 407 538
+greedy tokens/s, p95 ms per completion, calls, hits, attempts 460.885 94.733 554 406 541
+labels8 vs AR ratio and central bootstrap range (0.90638, 0.88202, 0.929232)
+labels8 vs rrs ratio and central bootstrap range (1.023865, 0.982136, 1.064193)
+labels8 vs greedy ratio and central bootstrap range (1.007939, 0.967979, 1.043583)
+labels32 vs AR ratio and central bootstrap range (0.882689, 0.869109, 0.893379)
+labels32 vs rrs ratio and central bootstrap range (0.997103, 0.980734, 1.01996)
+labels32 vs greedy ratio and central bootstrap range (0.981593, 0.958567, 1.003133)
+labels128 vs AR ratio and central bootstrap range (0.859166, 0.843841, 0.876377)
+labels128 vs rrs ratio and central bootstrap range (0.970532, 0.941213, 1.003151)
+labels128 vs greedy ratio and central bootstrap range (0.955435, 0.929765, 0.979053)
+PASS. All 120 path digests and counters agree, including 48 lookups.
+ablation AR tokens/s 511.358 ratio to target (1.0, 1.0, 1.0)
+ablation labels8 tokens/s 466.467 ratio to target (0.912212, 0.888652, 0.935104)
+ablation replay8 tokens/s 543.325 ratio to target (1.062514, 1.039369, 1.086874)
+ablation gain over real labeling (1.164767, 1.149374, 1.183138)
+seconds from real to target, real to lookup, fraction needed 0.1807 0.2911 0.620593
+ablation labels32 tokens/s 448.381 ratio to target (0.876844, 0.858382, 0.896537)
+ablation replay32 tokens/s 538.111 ratio to target (1.052317, 1.033666, 1.069242)
+ablation gain over real labeling (1.20012, 1.188387, 1.213672)
+seconds from real to target, real to lookup, fraction needed 0.2637 0.357 0.738569
+PASS. Table 7 matches the archive.
+PASS. Table 8 matches the archive.
+PASS. Table 9 matches the archive.

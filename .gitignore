@@ -1,0 +1,13 @@
+**/cache/
+**/__pycache__/
+*.pyc
+*.obj
+*.dll
+*.exp
+*.so
+*.lib
+*.bin
+*.olean
+*.pt
+*.safetensors
+*.npz
