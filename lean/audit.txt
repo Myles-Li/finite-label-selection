@@ -1,0 +1,681 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+FiniteLabels.Protocol 25 7e47fdd53208e3b4e024a11e01ae3ea3838db5d1069eddc4cb6d308140f7cf8f
+FiniteLabels.Cuts 8 c001eea9a86d2aa8bd4eb520ab442681d36c5a6bfeec9051d668f222e66928b0
+FiniteLabels.Profile 10 765e6c340897c5c4d8cb3037d05a8bd6f01522698d716ac705b7282975479eb5
+FiniteLabels.Mixture 6 0884db2ea9d8181b974294a74217936cea880c07c92d1d1ac839824d97f62510
+FiniteLabels.Allocation 2 eb4005c473a7d6417ac5f5eff023e3f1f5b80075c2da77d43dd445edf55e7702
+FiniteLabels.Intervals 12 53189895e9b0d954ae990dc2dc9a6134548ac844aec245ed069229c85d0af50e
+FiniteLabels.Highest 7 6432d1e4dda29696ebc95aadc08ec87cda711ce3771508046fb8d9e68ad5f279
+FiniteLabels.Realization 9 cd565b2d0a86bbb39a42290aa9eba6b37533e2a98fa077923fed57b72a934f1e
+FiniteLabels.Envelope 9 a1247821ae4cff77c1112aaec26bbf986a0d7dac355c283c6a6043a035bd80c8
+FiniteLabels.Flat 18 257bcc0342696faa06bdb64fba7dc84d7ca36bfaa4cf87ea16828090f41fde92
+FiniteLabels.Benchmark 12 d8396a3b79dc31db9272fea90b5cc0015d0892685fa23a08467bcb7e5285f220
+FiniteLabels.Lower 4 67914914727eec5b35e3058891c0d6037da660d972ce89b964a6d02e73f8c7a1
+FiniteLabels.Upper 9 a3eb3322e663dfba243ae219a05ddc663eba10a48141109a7584f0bba97e17d7
+FiniteLabels.Barycenter 2 72d3132845f14d3664b2d1470c9420aaa8d664594b892e078dcaa40b637af2c1
+FiniteLabels.Continuous 6 0ea63c17351aad062c06a2de5fb72cd34b18863ec252ac8858db316aa170b017
+FiniteLabels.Public 4 5ef7b5d98f3ab3f851882bb12ee9d781c97b881ccab7d1d742f8e9bf877e663d
+FiniteLabels.Game 11 bab4cef3c9a118cc29c0be9ddbc80df7e0d9004ff632a81eac8ef8902be5c98a
+FiniteLabels.Minimax 7 1001a06adb7e7ee05b8f727f38e5f98dc51fb3b20ff73a5244fee97e0ad14b31
+FiniteLabels.Attainment 6 641ef6f5d8a1ef76d10ed0b419bfd4626da970f15c47b2e1500759db497f85ec
+FiniteLabels.Quadratic 8 ffd354bcebeb1752bfa9d033046063185a4e4ea57bc3c191d8e73444f6f29b39
+FiniteLabels.Three 12 b6f641912cbe94542fce84980b24ca8fc076ac25f5721a9a6920262ff429653b
+FiniteLabels.Parameters 20 1d4d777b4d56eb15efc4bad06bd0a2bf8ca95db3ae74395ba06b5377752e8267
+FiniteLabels.Primal 15 67eacc45757e469db1b41c6ad2f6a1fd4a5b42ea808d177623d5850c6f302595
+FiniteLabels.Dual 19 049fc925c5e4bd16f566a6a04a0cd64944d107d3b85e2b71ee899124d9a1a293
+FiniteLabels.Saddle 23 5b9411ac328278b41bdc32df5b8ca4da6a5491b7406bc89b42a5e5f4ca943d7a
+FiniteLabels.Secants 6 c196aa2e8a600e0d329853c54dfc202daf706439c7cbf01d72a5c397d397292f
+FiniteLabels.Unique 8 1f3d2c0a3a3031eb8aa1a13ba0cd6903ee1d384b0ac1e5481d8d9397a9735e49
+FiniteLabels.Midpoint 8 d37b4328465aa79212f04e07087806f3195f6eebc7ed143ccf6b37c17c6a200e
+FiniteLabels.Pieces 10 9fcba7c2480b59373e62499bda1aa3be38b075e04ced2e0fbe328218a531b7fa
+FiniteLabels.Support 3 316319d939cf3f113a455f527f51805f5419347f447775a1d9ce9afb0cc17d42
+FiniteLabels.FiniteGame 4 431f5704238d79e6e35a242b36c42fb82abcab3dd1b3c94004cf59ac68833636
+FiniteLabels.TwoLabels 9 606f6b116cd37a11f201a5b1c77fb1cbe9835b0d6a0d789eeb083c4be0f23c0a
+FiniteLabels.PeakBounds 4 e5dc1462e22430a6b638ed4c48a9532c0f10a6c28f217150336f827b0639c7c0
+FiniteLabels.Crest 9 9b0efaa012c8169dd5151806c9f5cba79e8ccc16ff1fddca2dd786e000996501
+FiniteLabels.MidBounds 3 6b42814f8d8dda29c6792aa68dda0b30a834de0614526f28fb67eb90c5322460
+FiniteLabels.Perturbation 2 cf9560298c85242724acf86088f61b35695e1e7e9b027910e29cffd1ebca93ec
+FiniteLabels.Variation 9 11bd808bdd85e156e26c347ba12445593f033e9ae420411ec80f23a5f2e04708
+FiniteLabels.Route 11 658fbf0c469edbf940566c1f4562570daca2f413dd7f913ee491cc9ff0587ef9
+FiniteLabels.Strict 2 31dfc97e091484969d4678309f05f6789498e9bde1b77e8be9685bc0c58627df
+FiniteLabels.RealScale 10 ea3e89da8b6bf790255a81b5550ca24136da90eb59132ac45389cf212561e58c
+FiniteLabels.Threshold 4 0e172a45d26534eaee2d12bba5d3642d4b3cbd49cf1d0f145f88bb7a6a226344
+FiniteLabels.Curvature 16 692b9cd2166d03bfd86efa24797318589e2f717f2c15dca11caf005ae0d125f4
+FiniteLabels.Brackets 7 d50e6dd524a0c2ae71f02f230c6b523b1db3cda5254a556b4982a349ec88e3b9
+FiniteLabels.Subdivision 3 dac6fbefb68e0f1cdd1b178ad73533e465a4b84957532671ae47b0d315afab81
+FiniteLabels.Blocks 9 a8afc1bd1d790c8a01146375ec32494fd126740ab5f995ed9851d6c72c3f884c
+FiniteLabels.Tests 6 d4e4416504080f30c80ce95b3de050dab068a9514f5d6b09e8b90ede781aaa30
+FiniteLabels.Mesh 8 450f177b7cd09a06750e57ae6125357d11543d7f7564610133893b4c95856784
+FiniteLabels.Lattice 3 f585462327a13a9f92aac1a4437958f7e16124c0fcf4b6c9746f14a5209123f6
+FiniteLabels.Phase 3 f55ac29ab6d0e33f160c8b635d548c2ccb22da9e9e1680f6d7899f1ba23748f4
+FiniteLabels.Limits 5 083de21ccdfe43ee10c4a703805e8caf836c330bd1bf27ebdf58caa7cb2e1bd6
+FiniteLabels.Transport 9 236e785aed4a66e51bd7a32fe75bb1a0fcd337dc854cf867b9f3c0691e18955f
+FiniteLabels.Kernels 14 68aa05da9613a66064733ae4caf88dc728b8fd0780158396bc636d927bf4c9a2
+FiniteLabels.Draws 13 259da3a1420c67c305377b392975fdb748e5eafe4968727f2775995f8392c578
+FiniteLabels.Projection 7 5428d25016542245df18e60dd998ca62123c063dc78b321bbba9bb620e3b084a
+FiniteLabels.Repeat 9 a628f6947d8a582414e520ba1cee551d2bb6bb9e35a49ad60f7dbb528b254555
+FiniteLabels.Observations 8 1935d5c569431720ea26091ae7173369b51ba57c15be5842214f6aa8516826f4
+FiniteLabels.Tilt 6 7d6ad1b377f10557dcf1b9abd3d06dae34d5dc9763a9eb4d5edc08b7afd92a04
+FiniteLabels.Supports 10 2bbf178ae565b86dea921e355c01148ecaf45dfdf09056c9b1979ab11d382161
+FiniteLabels.Rounding 1 041ba94fddfd5b5716d0c331c1c8193fde05ae19a37e581614d607c837440103
+FiniteLabels.GroupCuts 4 9a46f90fc12a1207d3d22356a48396ed95a678c0147b891a6173c032378eb45f
+FiniteLabels.Polynomial 4 424ed1abfa82d08b970a6aa6519961ce5cf55091418cf168e925c41f19eb8356
+FiniteLabels.Light 17 2c157def0a82a5a92a51e171794ddc2704d166e8e2d21285633f996468bc9494
+FiniteLabels.Channel 3 0c5fcc575eb0c2b14f4fcd9688a1ec0ed6d2f88e39d06e7ceac1a9c725d09531
+FiniteLabels.Selecting 7 e746370a4ef27d6dcb060fa4259733bb55b3d819c71c71ba593067e5055f770e
+FiniteLabels.Capacities 7 d27f14014af7aea24fb127848d857b65af3e68b0b68296372266a75b83c7636f
+FiniteLabels 0 1de88cc16fea2586095c08d29316715b656a8fb0f048ac28bade2aa974737a07
+'FiniteLabels.Joint.qnn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Joint.Qnn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Joint.Qsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Joint.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.seen_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.lists_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.rest_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.rest_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.seen_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.one_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.rate_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.lists_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.picked_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fresh_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.sum_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.union_guess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.guessing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.rated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.direct_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.output_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.refuse_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fallback_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.rate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.all_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.picked_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.cheapest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.subQ_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.subQ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.support_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.end_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.zero_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Protocol.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Protocol.output_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Protocol.accept_le_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Protocol.hit_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Protocol.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Protocol.necessary_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.prefix_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.next_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.telescopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.telescope_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.part_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.part_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.part_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.integral_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.overlap_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.overlap_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.overlap_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.overlap_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.winner_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.winner_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.win_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.highest_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.length_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.direct_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fresh_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.coupling_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.coupling_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.charge_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.charge_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.mixture_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.return_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.out_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.realize_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.dif_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.thin_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.earn_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.earn_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.envelope_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.cap_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.per_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.floor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.flat_interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.profile_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.at_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.at_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.at_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.monotone_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.profile_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.cut_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.cut_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.first_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.decline_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.right_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.left_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.cut_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Grid.cut_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.prob_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.all_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Full.outSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Full.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Full.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.uniform_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.uniform_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.le_chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.not_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.zero_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.hit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.power_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.round_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Hard.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.lower_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.budget_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.budget_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.avg_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.avg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.subset_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.achieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.excluded_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.upper_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.compact_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.match_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.continuous_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.continuous_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.profile_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.profile_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.grid_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.achieve_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.joint_marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.continuous_stat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.finite_public' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.to_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.game_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.game_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.loss_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.loss_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.loss_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.risk_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.risk_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.public_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fixed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.atomic_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.atomic_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.minimax_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.public_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fixed_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.hard_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.public_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fixed_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.risk_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.maximum_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.compact_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.record_fromRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.record_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.two_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.two_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.step_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.long_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fixed_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fixed_two_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.hi0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.hi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.hi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.first_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.middle_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.last_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.knot_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.loss_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.at_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fair_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.fair_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.corollary_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.rp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.eqn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.rs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.rl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.lh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.mp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.Vh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.b0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.bmono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.bc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.range_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.surj_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.brow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.path_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.path_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.draw_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.uniform_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.risk_eq_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.piecewiseIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.inner_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.second_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.side_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.low_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.high_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.middle_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.upper_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.primal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.integrable_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.cost_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.cost_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.deriv_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dual_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.cost_equal_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.minor_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.minor_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.minor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.path_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.minor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dual_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.first_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.second_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.kern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.kernel_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.score_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.score_draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.double_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.price_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.kernel_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.score_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.integral_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.price_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.risk_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.lower_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.upper_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.exact_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.optimal_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.four_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.four_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.four_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.test_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.interval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.mass_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.first_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.theorem_four_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.quad_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.mid_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.width_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.middle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.mid_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.affineBetween.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.affineBetween.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.hinge_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.kernel_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.count_boundaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.curve_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.curve_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.curve_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.local_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.dominate_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.gap_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.support_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.finite_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.finite_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.limited_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Saddle.corollary_four_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.corner_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.two_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.moment_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.moment_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.two_dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.pure_public' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.singleton_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.one_dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.no_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.first_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.last_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.last_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Kpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.pow_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.tangent_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.next_crest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.first_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.convex_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.uniformize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.strict_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.drift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.drift_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.alpha_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Crest.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.middle_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.last_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.flat_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.err_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.err_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.err_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.sec_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.err_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.err_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.err_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.stop_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.end_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.end_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.initial_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.grid_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.gap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.gap_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.Route.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.barrier_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.barrier_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.fixed_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Peak.two_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.strict_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.threshold_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.theorem_four_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.Cpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.norm_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.density_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.lower_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.upper_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.lower_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.upper_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mark_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mark_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mark_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.no_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.bracket_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.affine_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.bracket_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.subdivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.fixed_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.average_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.edge_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mass_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mesh_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.block_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.count_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.fixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.deterministic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.block_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.integral_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.public_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.makeGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.saw_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.saw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mean_saw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mesh_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mesh_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.mesh_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.exact_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.fixed_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.public_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.squeeze_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.fixed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.public_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Asymptotic.theorem_one_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.load_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mean_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mean_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mean_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mean_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mean_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.prob_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.mix_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.pure_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Lottery.send_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.mem_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Transport.iid_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.left_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.enough_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.draw_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.cpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.rnn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.step_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.step_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.law_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.orig_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.project_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.after_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.ranked_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.ranked_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.consume_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.support_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.lower_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.step_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.subset_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.compare_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.range_utility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.utility_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.utility_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.actual_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.actual_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.actual_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.transfer_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.law_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.tilt_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.mask_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.factor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.tilted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.monotone_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.proximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.knot_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Chain.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Chain.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Chain.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Chain.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Chain.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.split_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Chain.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.hinge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.poly_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.confined_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.power_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.poly_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.heavy_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.light_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.add_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.sum_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.left_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.norm_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.norm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.norm_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.coeff_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.coeff_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.at_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Source.light_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.visible_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.output_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.hit_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.hit_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.direct_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.implement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.encode_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.encode_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.valid_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.table_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.col_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteLabels.Successive.Encodes.col' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 65 modules and 545 named statements
+replaying FiniteLabels.Saddle
+replaying FiniteLabels.Envelope
+replaying FiniteLabels.Quadratic
+replaying FiniteLabels.Polynomial
+replaying FiniteLabels.Attainment
+replaying FiniteLabels.Tests
+replaying FiniteLabels.Realization
+replaying FiniteLabels.Subdivision
+replaying FiniteLabels.Phase
+replaying FiniteLabels.Rounding
+replaying FiniteLabels.Public
+replaying FiniteLabels.Profile
+replaying FiniteLabels.Brackets
+replaying FiniteLabels.Primal
+replaying FiniteLabels.MidBounds
+replaying FiniteLabels.Crest
+replaying FiniteLabels.Blocks
+replaying FiniteLabels.Highest
+replaying FiniteLabels.Channel
+replaying FiniteLabels.RealScale
+replaying FiniteLabels.Tilt
+replaying FiniteLabels.TwoLabels
+replaying FiniteLabels.Supports
+replaying FiniteLabels.Variation
+replaying FiniteLabels.Minimax
+replaying FiniteLabels.FiniteGame
+replaying FiniteLabels.Protocol
+replaying FiniteLabels.Flat
+replaying FiniteLabels.Dual
+replaying FiniteLabels.Draws
+replaying FiniteLabels.Unique
+replaying FiniteLabels.Transport
+replaying FiniteLabels.Light
+replaying FiniteLabels.Curvature
+replaying FiniteLabels.Benchmark
+replaying FiniteLabels.Three
+replaying FiniteLabels.Parameters
+replaying FiniteLabels.Continuous
+replaying FiniteLabels.GroupCuts
+replaying FiniteLabels.Perturbation
+replaying FiniteLabels.Intervals
+replaying FiniteLabels.Route
+replaying FiniteLabels.Game
+replaying FiniteLabels.Limits
+replaying FiniteLabels.Lower
+replaying FiniteLabels.Upper
+replaying FiniteLabels.Cuts
+replaying FiniteLabels.Pieces
+replaying FiniteLabels.Midpoint
+replaying FiniteLabels.Allocation
+replaying FiniteLabels.Selecting
+replaying FiniteLabels.Kernels
+replaying FiniteLabels.Capacities
+replaying FiniteLabels.Secants
+replaying FiniteLabels.Barycenter
+replaying FiniteLabels.Strict
+replaying FiniteLabels.Support
+replaying FiniteLabels.Threshold
+replaying FiniteLabels.Repeat
+replaying FiniteLabels.Lattice
+replaying FiniteLabels.Mixture
+replaying FiniteLabels.Observations
+replaying FiniteLabels.Mesh
+replaying FiniteLabels.Projection
+replaying FiniteLabels.PeakBounds
+replaying FiniteLabels
+PASS Lean kernel replay relative to imports. No external proof checker.

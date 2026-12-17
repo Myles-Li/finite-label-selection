@@ -1,6 +1,6 @@
 # Unbiased Candidate Selection with Finite Labels and Shared Randomness
 
-[Read the paper (PDF)](paper/output/pdf/finite-labels-en.pdf) · [Typst source](paper/paper.typ) · [Lean coverage](paper/LEAN.md) · [Reproduce the math](paper/README.md) · [CPU](runtime/README.md) · [GPU](runtime/GPU.md)
+[Read the paper (PDF)](paper/output/pdf/finite-labels-en.pdf) · [Typst source](paper/paper.typ) · [Lean proofs](lean/README.md) · [Rational certificates](paper/LEAN.md) · [Reproduce the math](paper/README.md) · [CPU](runtime/README.md) · [GPU](runtime/GPU.md)
 
 A language model can propose several possible next tokens. A verifier can reuse one of them or sample a replacement, but every token must still appear with exactly the probability assigned by the target model. How much does the verifier lose when it sees only a short label for each proposal?
 
@@ -16,10 +16,27 @@ With **two independent proposals and three labels**, the best fixed encoding sch
 | --- | --- | --- |
 | When does sharing help? | For every fixed number of independent proposals $k\ge 2$, exactly when the label budget $m\ge 3$. | Theorem 4C and [finite checks](paper/checks/threshold.py) |
 | What is the price of a finite lottery? | For two proposals and three labels, the excess loss with at most $s$ public choices is of order $1/s^2$. | Theorem 4A, Corollary 4B and [rational certificates](paper/checks/saddle.py) |
-| Which parts are formalized? | Lean verifies bounds for the rational three-label game and supporting lemmas. The continuous saddle point and general protocol reductions remain paper proofs. | [Lean file](paper/FiniteLabels.lean), [scope](paper/LEAN.md) and [52 dependency reports](paper/lean-check.txt) |
+| Which parts are formalized? | The independent-proposal minimax identity, both limits, the exact three-label saddle point and its uniqueness, and the sharing threshold have Lean proofs. Proposition 6 is partial. | [Theorem map](lean/README.md), [kernel audit](lean/audit.txt) and [earlier certificates](paper/LEAN.md) |
 | Does it speed up generation? | Fixed labels improved direct return on matched TinyStories contexts. Target-only generation was faster than every tested speculative method on both CPU and GPU. | Appendices E and F, [CPU checks](runtime/validation.txt) and [GPU checks](runtime/gpu-check.txt) |
 
 Both distributions are known. Given the shared seed, all positions use the same encoding rule with fresh private randomness at each occurrence, even for duplicates. Different rules at different positions can do better. Returning a proposal directly and matching one by chance on replacement are separate events. Appendix C covers a particular projection of three successive draws without replacement.
+
+## Help finish the formalization
+
+*I need someone to Lean on.*
+
+Start with [Theorem 1](lean/FiniteLabels/Minimax.lean) and [its two limits](lean/FiniteLabels/Limits.lean). For the continuous three-label game, [Theorem 4A](lean/FiniteLabels/Unique.lean) proves uniqueness of the optimal partition law. [Theorem 4C](lean/FiniteLabels/Threshold.lean) determines when even two public choices improve the worst-case guarantee.
+
+The next contribution we would welcome is a proof of the **upper bound in Proposition 6** for three successive draws. The [projection](lean/FiniteLabels/Projection.lean), [compression bound](lean/FiniteLabels/GroupCuts.lean) and [selector](lean/FiniteLabels/Selecting.lean) are checked separately. The missing step is to turn the compressed light-token capacities into a feasible rule on the observed label lists. The [proof guide](lean/README.md) gives the interfaces and the two remaining lower bounds. Small, self-contained pull requests are welcome.
+
+To replay the Mathlib proofs with Lean 4.33.1, start at the repository root. The first two Lake commands in the Lean directory fetch dependencies and their caches.
+
+```sh
+cd lean
+lake update
+lake exe cache get
+lake env python3 -B audit.py --replay
+```
 
 ## Check the release offline
 
@@ -29,7 +46,7 @@ From a fresh checkout, run the following with standard Python and assertions ena
 python -B check.py
 ```
 
-With Lean 4.8.0 available, run `python -B check.py --lean` or just `lean -j 1 paper/FiniteLabels.lean`. The Lean file imports only Init. For the paper build, install the [pinned Python packages](paper/README.md) and add `--pdf`. The manifest records exact bytes. Use a clean copy for changes and for new timings.
+For the separate integer certificates, use Lean 4.8.0 from the repository root and run `python -B check.py --lean` or just `lean -j 1 paper/FiniteLabels.lean`. That standalone file imports only Init. The offline command does not rebuild the Mathlib proofs. For the paper build, install the [pinned Python packages](paper/README.md) and add `--pdf`. The manifest records exact bytes. Use a clean copy for changes and for new timings.
 
 ## Implementation and limits
 

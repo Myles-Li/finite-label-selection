@@ -45,7 +45,7 @@ for name in ['output/pdf/finite-labels-en.pdf','paper.typ','profiles.svg','saddl
     assert name+' SHA256 '+hashlib.sha256((root/name).read_bytes()).hexdigest() in report
 for i,terms in [(9,['Theorem 4A','0.03763510394']),(11,['Corollary 4B']),(12,['Theorem 4C']),
                 (14,['Figure 2.','0.03763510293956','0.03763510709229','107136','838860800000']),
-                (26,['Lean 4.8.0','binary64']),(28,['Table 4.','Table 5.','242.56','102.83','121.60']),
+                (26,['Lean 4.8.0','Lean 4.33.1','Coverage of Proposition 6 is partial','binary64']),(28,['Table 4.','Table 5.','242.56','102.83','121.60']),
                 (29,['Table 6.','77.5967%','106','22']),
                 (30,['Table 7.','Table 8.','79.1630%','77.5958%','360.01','464.54']),
                 (31,['Table 9.','423.62','431.06','replay'])]:

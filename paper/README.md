@@ -2,7 +2,7 @@
 
 [Manuscript for review](output/pdf/finite-labels-en.pdf) · [Editable source](paper.typ) · [Reference run](checks/results.txt)
 
-See [Lean scope and commands](LEAN.md) for the independently checked rational game bounds. Theorem 4A identifies the exact optimum for two draws and three labels. Theorem 4C identifies the sharing threshold for every fixed proposal count. Appendices E and F report the CPU and GPU pilots. The repository includes the runtime sources and archived runs in a separate directory.
+See [Lean scope and commands](LEAN.md) for the Mathlib proofs and separate integer certificates. Theorem 4A identifies the exact optimum for two draws and three labels. Theorem 4C identifies the sharing threshold for every fixed proposal count. Appendices E and F report the CPU and GPU pilots. The repository includes the runtime sources and archived runs in a separate directory.
 
 ## Reproduce the calculations
 

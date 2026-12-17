@@ -18,7 +18,7 @@ Public 32-rule rank implementation: tables, paths 7 8388
 Tables 1 and 2, five quadratic pieces and 4,005 plotted points agree.
 Position-specific example: direct masses 0, 1/2, 3/8. Replacement mass 1/8.
 Figure 2: 2,002 plotted points agree with the independent calculation.
-paper.typ SHA256 2ddc2387e766de83ceb56de35620e66d0bebd6c66fb06505852567201f4d6eff
+paper.typ SHA256 d3f834365cfd4d855ca10501098898f4c4741ddcda9034c9ba69faca26794fa2
 profiles.svg SHA256 ecd96be4065abf5e5d591a3b932b297d9673129638c3fe6c3512670cca3b7e2f
 saddle.svg SHA256 33e844c92fc0a5176cf997a8b9cc216c70e46fe295a384dc8016b127ca0f96a9
 checks/pairs.csv SHA256 fdf7f54de181a11648b5098cc7fcac58f2bdafb1d35bb45f2be4416de615b98f
@@ -27,5 +27,5 @@ checks/saddle.csv SHA256 f161483855bc923234c6b7d0d0f8c9b2bd7ccce2898dde90dd6ae2a
 checks/threshold.csv SHA256 f1940b5b69ad427ce2b48bafa2342dd5bea94877c2db9d520349f1454a05afa1
 FiniteLabels.lean SHA256 d4ce6915b8e980eccbcf4881a656ae08eb1a56d29cc10274d1f187d67e332093
 lean-check.txt SHA256 759354083939342362654a76e97b3ed9b7214e2b2d792af56c163371cbfb0b3d
-output/pdf/finite-labels-en.pdf SHA256 60731ab1222173d4cff6789800274ef12c37deeb912792e1c46ad6dff0fce545
+output/pdf/finite-labels-en.pdf SHA256 70c71b57b4c088b29cae26e603b458404284f2f21257aaaf0f6ffe611c868d3c
 PASS. Finite checks and source comparisons completed.

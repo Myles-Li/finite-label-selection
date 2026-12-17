@@ -639,11 +639,13 @@ OpenAI Codex developed the arguments, wrote and ran the code, and drafted the ma
 
 == Which parts have been checked in Lean?
 
-The companion file #raw("FiniteLabels.lean") imports only Init in Lean 4.8.0. It checks integer-weight forms of the two-draw factorization, residual completion given capacity, exclusion, the lowest-rate allocation inequality and the passage from per-seed inequalities to averaged subset bounds. It also checks the arithmetic of Table 1, the length comparison in Section 6.3 and the global two-rule upper bound of Table 2 after denominators are cleared.
+The Mathlib development uses Lean 4.33.1. It proves the finite minimax identity and both limits in Theorem 1, including the passage from hidden tokens to partitions and back. The proof of the limits bounds curvature on successive blocks. It matches finitely many moments of a random shift, then uses compactness to obtain a single law for all test points. This route differs from the change of variable in Section 7.
 
-For Theorem 4A and Section 6.10, the formalized steps include the hinge comparison, clipping outside the test interval, completing the square and interpolating the lower certificate across a gap between successive atoms. The general lemmas assume test moments and support conditions. For the smaller bracket in Section 6.10, Lean checks those data outright, proves that each finite rational mixture has a single adverse test point, and verifies the upper lottery on all rational coordinates. For Theorem 4C the file checks the sign inequalities after the analytic derivative estimates. It also checks a separate two-draw construction for all label budgets of at least three.
+For two independent proposals and three labels, the formalization proves the exact optimum and uniqueness of the optimal partition law in Theorem 4A. It also proves the finite-support bounds of Corollary 4B and the threshold in Theorem 4C. The latter covers every fixed proposal count of at least two. The proof of uniqueness uses secant inequalities. The accompanying theorem map lists the statements and assumptions.
 
-The program and formal results complement the paper. The reductions from general stochastic protocols, the continuous saddle point, the analytic estimates in Sections 6 and 7 and the sampling projection have not been fully formalized. The companion scope table gives statement names and assumptions. The finite-weight proofs do not certify floating-point execution.
+The standalone file #raw("FiniteLabels.lean") uses only Init in Lean 4.8.0. It checks Table 1, the two-rule bound in Table 2, and the smaller pair of rational certificates in Section 6.10. The finer bracket with 2,048 intervals uses Python rational arithmetic.
+
+Coverage of Proposition 6 is partial. Lean checks the projection law, repeat bound, light-token compression inequality and conditional selector construction. The capacity argument still needs to connect these results. The two lower bounds and the alternative score argument in Appendix B remain paper proofs. Kernel replay is relative to the imported libraries. These checks give no guarantee about floating-point execution or speed.
 
 == A failure of floating-point arithmetic
 
