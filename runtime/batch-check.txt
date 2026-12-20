@@ -1,0 +1,14 @@
+PASS 3504 forced paths. All hit/miss paths through length 14, extremes through 74, error guard.
+8 M. PASS 72 pairs, shuffle, seeds, digests, counts and feasible reads. Also match Table 8 paths.
+AR polls 960 24 tokens/s 671.59 733.85 wins 21 of 24, ratio and prompt range 1.092713 1.063879 1.123706
+rrs polls 555 65 tokens/s 537.53 556.96 wins 18 of 24, ratio and prompt range 1.036148 1.022451 1.049459
+labels8 polls 556 71 tokens/s 532.16 554.83 wins 20 of 24, ratio and prompt range 1.04261 1.029443 1.057185
+Grouped labels8 vs AR (0.756056, 0.737289, 0.77601)
+Grouped labels8 vs rrs (0.996186, 0.952573, 1.032271)
+28 M. PASS 72 pairs, shuffle, seeds, digests, counts and feasible reads. Also match Table 8 paths.
+AR polls 960 24 tokens/s 513.79 553.23 wins 24 of 24, ratio and prompt range 1.076769 1.068919 1.086153
+rrs polls 569 69 tokens/s 460.23 477.36 wins 23 of 24, ratio and prompt range 1.037206 1.025502 1.051357
+labels8 polls 557 70 tokens/s 465.37 483.61 wins 22 of 24, ratio and prompt range 1.0392 1.026989 1.051714
+Grouped labels8 vs AR (0.874167, 0.847276, 0.898589)
+Grouped labels8 vs rrs (1.013107, 0.974392, 1.051386)
+PASS. All six rows of Table 10 agree.

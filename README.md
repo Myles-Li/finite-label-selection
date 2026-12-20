@@ -21,6 +21,12 @@ With **two independent proposals and three labels**, the best fixed encoding sch
 
 Both distributions are known. Given the shared seed, all positions use the same encoding rule with fresh private randomness at each occurrence, even for duplicates. Different rules at different positions can do better. Returning a proposal directly and matching one by chance on replacement are separate events. Appendix C covers a particular projection of three successive draws without replacement.
 
+## Can fewer waits make speculative decoding faster?
+
+For a fixed 40-token request, the host can queue several rounds before asking the GPU how many tokens are ready. We applied the same idea to ordinary generation. On one laptop GPU with TinyStories 8M and 28M targets, eight-label throughput rose by about 4% on both. **Ordinary generation gained more** and remained fastest. On 28M it delivered 553.23 tokens/s against 483.61 with eight labels. All 144 paired output digests and counters matched between schedules. The experiment did not test immediate stopping or streaming latency.
+
+See [the paired experiment and its limits](runtime/BATCH.md) and Appendix F.5. Run `python -B runtime/batch_check.py` to check the records and exercise the scheduling loop offline.
+
 ## Help finish the formalization
 
 *I need someone to Lean on.*
@@ -62,4 +68,4 @@ The paper credits previous work on multi-draft sampling, auctions, quantization 
 
 Original software and Lean proof sources use the [MIT License](LICENSE). The original paper, explanatory text, figures and tables use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the work by title, version or commit and source link, include the license link and indicate any changes.
 
-See [licensing and attribution](LICENSING.md) for the exact scope. Third-party materials, dependencies, models and tokenizers retain their own terms. Standalone CSV files, logs and manifests are outside these grants.
+See [licensing and attribution](LICENSING.md) for the exact scope. Third-party materials, dependencies, models and tokenizers retain their own terms. Standalone CSV and JSON records, logs and manifests are outside these grants.

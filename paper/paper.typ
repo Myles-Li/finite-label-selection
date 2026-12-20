@@ -772,6 +772,34 @@ For eight labels versus sequential rejection in Table 8, the central 95% of thro
 A preliminary histogram summed contributions in variable order. A rounding difference inserted a tiny exchange and shifted the random draws used by later exchanges. The reported version uses fixed summation order. Twenty repeats of the affected case gave the same token digest. On the archived model inputs, reconstructed label channels had maximum coordinate error below $3 dot 10^(-14)$. The cached and full passes of the same implementation differed by less than $5 dot 10^(-6)$ in total variation on the cache tests. These are numerical checks. The exact guarantees concern the mathematical protocol.
 
 #pagebreak()
+= F.5. How often must the host read progress?
+
+An ordinary decoding round emits one token. A speculative round emits one or two. Reading the device counter after every round forces the host to wait, even when the sequence is far from its length limit. Can either method benefit more from waiting less often?
+
+With 40 slots left, we queue 20 speculative rounds before reading the counter. If 13 rounds hit, 33 slots have been filled. We can queue three more rounds with seven slots left. In general, we queue half the remaining length rounded down, then read progress again. A final single slot uses ordinary sampling. Target-only decoding can queue the whole request at once. The device still runs one graph per round, with the same sampling operations.
+
+#tbl((0.74fr,1.42fr,0.78fr,0.84fr,0.95fr,1.04fr,0.80fr,1.65fr),hd[Target],hd[Method],hd[Reads\ single],hd[Reads\ grouped],hd[tok/s\ single],hd[tok/s\ grouped],hd[Ratio],hd[95% range],
+ [8M],[Target only],[960],[24],[671.59],[733.85],[1.093],[1.064 to 1.124],
+ [8M],[Rejection],[555],[65],[537.53],[556.96],[1.036],[1.022 to 1.049],
+ [8M],[8 labels],[556],[71],[532.16],[554.83],[1.043],[1.029 to 1.057],
+ [28M],[Target only],[960],[24],[513.79],[553.23],[1.077],[1.069 to 1.086],
+ [28M],[Rejection],[569],[69],[460.23],[477.36],[1.037],[1.026 to 1.051],
+ [28M],[8 labels],[557],[70],[465.37],[483.61],[1.039],[1.027 to 1.052])
+#caption[*Table 10.* Single means polling after each round. Grouped means polling after a block of rounds. Reads count host requests for progress over 24 generations. Each throughput uses 960 tokens. Ratios divide grouped throughput by per-round throughput. Ranges resample whole prompts as in Section F.4.]
+
+== A matched comparison
+
+We shuffled all six combinations within each prompt and seed block on each target. We kept the device, token budget and timing boundaries of Section F.2. This experiment used PyTorch 2.15.0+cu132 on Windows. Timings include prefill and final output transfer and exclude model loading, graph capture and hashing. Compare the two schedules within this experiment. Machine clocks varied across sessions.
+
+We reset the device seed for each generation. All 144 pairs agreed on the 64-bit output digest, round and attempt counts, direct returns, hits and end-of-sequence counts. The same fields also matched the corresponding Table 8 runs. These checks cannot recover the full token sequences or establish equality of output distributions.
+
+== The baseline gains more
+
+Eight-label throughput rose by about 4% on each target. Target-only throughput rose by about 9% and 8%, respectively. After grouping, eight labels reached 75.6% and 87.4% of target-only throughput. Against grouped rejection, the prompt ranges for the ratios were 0.953 to 1.032 and 0.974 to 1.051. Both include one.
+
+The experiment uses one request at a time and counts end-of-sequence tokens toward a fixed length. It does not measure immediate stopping, streaming latency or concurrent requests.
+
+#pagebreak()
 = References
 #let refrow(n,txt,url) = block(width:100%,below:10pt)[
  #set text(size:10.8pt)

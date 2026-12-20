@@ -47,8 +47,10 @@ with tempfile.TemporaryDirectory() as scratch:
         for name in ['paper/figure.py','paper/saddle_figure.py','paper/build.py']:
             run(sys.executable,'-B',name)
     for name in ['paper/checks/verify.py','runtime/rational.py','runtime/summarize.py',
-                 'runtime/audit_followup.py','runtime/gpu_summary.py']:
+                 'runtime/audit_followup.py','runtime/gpu_summary.py','runtime/batch_check.py']:
         output=run(sys.executable,'-B',name)
+        if name=='runtime/batch_check.py':
+            assert output.splitlines()==(tmp/'runtime/batch-check.txt').read_text('utf8').splitlines()
         if name=='runtime/gpu_summary.py':
             assert output.splitlines()==(tmp/'runtime/gpu-check.txt').read_text('utf8').splitlines()
     if args.pdf:run(sys.executable,'-B','paper/checks/pdf_check.py')

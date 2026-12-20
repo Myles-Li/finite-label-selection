@@ -2,6 +2,8 @@
 
 [Audit output](gpu-check.txt) · [Offline audit](gpu_summary.py) · [CPU comparison](README.md) · [Algorithm](ALGORITHM.md)
 
+[Appendix F.5](BATCH.md) adds a separate fixed-length comparison with fewer host reads for all three methods, including ordinary sampling. The timings below and the original CSVs refer to the per-round experiments in Sections F.1 to F.4.
+
 Appendix F asks whether the reduction in target calls pays for the extra operations. These runs use a fixed stochastic encoder with independent private marks at both positions. Shared partition lotteries are evaluated separately in Appendix E.3, without timing.
 
 | Target | Direct probability, rejection → 8 labels | Target only, tokens/s | Rejection, tokens/s | 8 labels, tokens/s |

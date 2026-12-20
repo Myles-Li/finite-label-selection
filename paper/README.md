@@ -2,7 +2,7 @@
 
 [Manuscript for review](output/pdf/finite-labels-en.pdf) · [Editable source](paper.typ) · [Reference run](checks/results.txt)
 
-See [Lean scope and commands](LEAN.md) for the Mathlib proofs and separate integer certificates. Theorem 4A identifies the exact optimum for two draws and three labels. Theorem 4C identifies the sharing threshold for every fixed proposal count. Appendices E and F report the CPU and GPU pilots. The repository includes the runtime sources and archived runs in a separate directory.
+See [Lean scope and commands](LEAN.md) for the Mathlib proofs and separate integer certificates. Theorem 4A identifies the exact optimum for two draws and three labels. Theorem 4C identifies the sharing threshold for every fixed proposal count. Appendices E and F report the CPU and GPU pilots. Appendix F.5 compares two schedules for querying device progress during fixed-length generation. The full repository includes the runtime sources and archived runs separately. From the repository root, `python -B runtime/batch_check.py` audits Table 10 against the paired JSON records. The manuscript-only review kit omits the runtime directory.
 
 ## Reproduce the calculations
 
@@ -12,7 +12,7 @@ Extract the archive before running any command. Work from the directory that con
 python -B checks/verify.py
 ```
 
-The command regenerates `checks/pairs.csv`, `checks/plans.csv`, `checks/saddle.csv`, `checks/threshold.csv` and `checks/results.txt`. It exits with a nonzero status on failure. The reference output includes hashes for the manuscript, SVG, CSV files and supplied PDF. It also checks the numerical values printed in the manuscript against the calculations. No model, GPU, remote data, network connection or access to the rest of the project is required.
+The command regenerates `checks/pairs.csv`, `checks/plans.csv`, `checks/saddle.csv`, `checks/threshold.csv` and `checks/results.txt`. It exits with a nonzero status on failure. The reference output includes hashes for the manuscript, SVG, CSV files and supplied PDF. It also checks the finite mathematical examples and the figures. The runtime audits in the full repository cover the model experiments. No model, GPU, remote data, network connection or access to the rest of the project is required.
 
 | File | Calculation |
 | --- | --- |

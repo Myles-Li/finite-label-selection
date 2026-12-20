@@ -106,7 +106,7 @@ def main():
         emit(r.stdout.strip())
     src = (root/'paper.typ').read_text('utf8')
     assert not re.search(r'[\u3400-\u9fff]|\banonymous\b|\bauthor\s*:|Equation @',src,re.I)
-    assert src.count('#refrow(') == 15 and src.count('#pagebreak()') == 32
+    assert src.count('#refrow(') == 15 and src.count('#pagebreak()') == 33
     assert len(set(re.findall(r'"(https://[^"]+)"',src))) == 18
     assert src.index('Abstract.') < src.index('Table 1.') < src.index('2. Model') < src.index('Theorem 1.')
     check_table_one(src)

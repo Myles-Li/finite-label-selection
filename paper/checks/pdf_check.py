@@ -16,11 +16,11 @@ assert doc.metadata.title == title and not doc.metadata.author
 assert not doc.xmp_metadata or not doc.xmp_metadata.dc_creator
 assert not re.search(r'(?i)\bauthor\s*:',source)
 pages = [' '.join(unicodedata.normalize('NFKC',page.extract_text()).split()) for page in doc.pages]
-assert len(pages) == 33
+assert len(pages) == 34
 # Letter spacing in the running category can appear as spaces in extracted text.
 assert pages[0].replace(' ','').startswith('PROBABILITYANDINFORMATIONTHEORY'+title.replace(' ','')+'Abstract.')
 for i,body in enumerate(pages,1):
-    assert len(body)>1500 and body.endswith(f' {i} / 33')
+    assert len(body)>1500 and body.endswith(f' {i} / 34')
     assert not re.search(r'[\u3400-\u9fff\ufffd\u0307]|\banonymous\b|Equation Equation|\?\?',body,re.I)
     assert not re.search(r'\b[A-Za-z]:[\\/]',body)
 for s in ('Heads 1 2, 3 4, 5 4% 16% 16% 32% 32%', 'Tails 1, 2 3, 4 5 8% 8% 24% 24% 36%',
@@ -48,7 +48,13 @@ for i,terms in [(9,['Theorem 4A','0.03763510394']),(11,['Corollary 4B']),(12,['T
                 (26,['Lean 4.8.0','Lean 4.33.1','Coverage of Proposition 6 is partial','binary64']),(28,['Table 4.','Table 5.','242.56','102.83','121.60']),
                 (29,['Table 6.','77.5967%','106','22']),
                 (30,['Table 7.','Table 8.','79.1630%','77.5958%','360.01','464.54']),
-                (31,['Table 9.','423.62','431.06','replay'])]:
+                (31,['Table 9.','423.62','431.06','replay']),
+                (32,['Table 10.','144 pairs','75.6%','87.4%','0.953 to 1.032','0.974 to 1.051'])]:
     for term in terms:assert term in pages[i],(i+1,term)
-print('PASS. 33 pages, title and metadata, 9 numbered tables, 2 figures, 15 references, 18 linked URLs, 10 file hashes.')
+data = source.split('*Table 10.*')[0].rsplit('#tbl(',1)[-1].split('#caption[')[0].splitlines()[1:]
+assert len(data) == 6
+for line in data:
+    row = ' '.join(re.findall(r'\[([^]]+)\]',line))
+    assert row and row in pages[32],row
+print('PASS. 34 pages, title and metadata, 10 numbered tables, 2 figures, 15 references, 18 linked URLs, 10 file hashes.')
 print('No byline or author metadata. Link checks compare PDF destinations with the source offline.')
