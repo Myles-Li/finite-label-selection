@@ -6,7 +6,7 @@ if not __debug__:
 root=Path(__file__).resolve().parent
 ap=argparse.ArgumentParser(description=__doc__)
 ap.add_argument('--lean',action='store_true',help='Also run Lean 4.8.0 and compare the axiom report')
-ap.add_argument('--pdf',action='store_true',help='Rebuild and check the manuscript with the pinned Python packages')
+ap.add_argument('--pdf',action='store_true',help='Rebuild the preprint offline with the verified style and a populated Tectonic cache')
 args=ap.parse_args()
 record={}
 for line in (root/'SHA256SUMS').read_text('ascii').splitlines():
@@ -44,8 +44,13 @@ with tempfile.TemporaryDirectory() as scratch:
         log=run('lean','-j','1','paper/FiniteLabels.lean')
         assert log.splitlines()==(tmp/'paper/lean-check.txt').read_text('utf-8-sig').splitlines()[1:]
     if args.pdf:
-        for name in ['paper/figure.py','paper/saddle_figure.py','paper/build.py']:
+        style = root/'paper/jmlr2e.sty'
+        if not style.is_file():
+            raise SystemExit('First run python -B paper/fetch_style.py and python -B paper/build.py')
+        shutil.copyfile(style,tmp/'paper/jmlr2e.sty')
+        for name in ['paper/figure.py','paper/saddle_figure.py']:
             run(sys.executable,'-B',name)
+        run(sys.executable,'-B','paper/build.py','--cached')
     for name in ['paper/checks/verify.py','runtime/rational.py','runtime/summarize.py',
                  'runtime/audit_followup.py','runtime/gpu_summary.py','runtime/batch_check.py']:
         output=run(sys.executable,'-B',name)

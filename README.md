@@ -1,6 +1,6 @@
 # Unbiased Candidate Selection with Finite Labels and Shared Randomness
 
-[Read the paper (PDF)](paper/output/pdf/finite-labels-en.pdf) · [Typst source](paper/paper.typ) · [Lean proofs](lean/README.md) · [Rational certificates](paper/LEAN.md) · [Reproduce the math](paper/README.md) · [CPU](runtime/README.md) · [GPU](runtime/GPU.md) · [MIT and CC BY 4.0](LICENSING.md)
+[Read the paper (PDF)](paper/output/pdf/finite-labels-en.pdf) · [LaTeX source](paper/paper.tex) · [Rebuild the preprint](paper/BUILD.md) · [Lean proofs](lean/README.md) · [Rational certificates](paper/LEAN.md) · [Reproduce the math](paper/README.md) · [CPU](runtime/README.md) · [GPU](runtime/GPU.md) · [MIT and CC BY 4.0](LICENSING.md)
 
 A language model can propose several possible next tokens. A verifier can reuse one of them or sample a replacement, but every token must still appear with exactly the probability assigned by the target model. How much does the verifier lose when it sees only a short label for each proposal?
 
@@ -9,6 +9,8 @@ With **two independent proposals and three labels**, the best fixed encoding sch
 ![Loss profiles for two independent proposals and three labels. Sharing the rule lowers the maximum loss.](loss.svg)
 
 *The dashed curve has three peaks. A shared lottery spreads the risk over a whole interval, lowering the highest point. The guarantee concerns the worst case. Individual inputs can favor the fixed rule.*
+
+The [preprint](paper/output/pdf/finite-labels-en.pdf) now uses the JMLR preprint style. The theorem numbers, mathematical claims and experimental records are unchanged. The [previous source](paper/paper.typ) remains available for comparison.
 
 ## Results and evidence
 
@@ -52,7 +54,7 @@ From a fresh checkout, run the following with standard Python and assertions ena
 python -B check.py
 ```
 
-For the separate integer certificates, use Lean 4.8.0 from the repository root and run `python -B check.py --lean` or just `lean -j 1 paper/FiniteLabels.lean`. That standalone file imports only Init. The offline command does not rebuild the Mathlib proofs. For the paper build, install the [pinned Python packages](paper/README.md) and add `--pdf`. The manifest records exact bytes. Use a clean copy for changes and for new timings.
+For the separate integer certificates, use Lean 4.8.0 from the repository root and run `python -B check.py --lean` or just `lean -j 1 paper/FiniteLabels.lean`. That standalone file imports only Init. The offline command does not rebuild the Mathlib proofs. For the paper build, follow [the setup instructions](paper/BUILD.md) first, then add `--pdf`. The official JMLR style is downloaded separately and verified by SHA-256. The manifest records exact bytes. Use a clean copy for changes and for new timings.
 
 ## Implementation and limits
 

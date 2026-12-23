@@ -97,7 +97,7 @@ def position_test():
     emit('Position-specific example: direct masses 0, 1/2, 3/8. Replacement mass 1/8.')
 
 def main():
-    for script in ['audit.py','second.py','projection.py','saddle.py','threshold.py','shared.py']:
+    for script in ['latex.py','audit.py','second.py','projection.py','saddle.py','threshold.py','shared.py']:
         r = subprocess.run([sys.executable,'-B',str(base/script)],cwd=base,
                            capture_output=True,text=True,encoding='utf8',
                            env=dict(os.environ,PYTHONUTF8='1'))
@@ -153,7 +153,7 @@ def main():
         assert pair[0] in report and pair[1] in src
     for fraction in ('3817/4200','1423/1800','865063/1125000','9639083168/11853515625'):
         assert fraction in src and fraction in report
-    for name in ['paper.typ','profiles.svg','saddle.svg','checks/pairs.csv','checks/plans.csv','checks/saddle.csv','checks/threshold.csv','FiniteLabels.lean','lean-check.txt','output/pdf/finite-labels-en.pdf']:
+    for name in ['paper.tex','paper.typ','profiles.pdf','saddle.pdf','profiles.svg','saddle.svg','checks/pairs.csv','checks/plans.csv','checks/saddle.csv','checks/threshold.csv','FiniteLabels.lean','lean-check.txt','output/pdf/finite-labels-en.pdf']:
         f = root/name
         if f.exists():
             emit(name+' SHA256 '+hashlib.sha256(f.read_bytes()).hexdigest())
